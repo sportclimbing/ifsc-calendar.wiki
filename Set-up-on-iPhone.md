@@ -5,7 +5,7 @@ Follow these steps to set up the calendar on your iPhone:
 - Tap on "Calendars" at the very bottom
 - Tap on "Add Calendar"
 - Tap on "Add Subscription Calendar"
-- Paste this URL into the URL field: `http://calendar.ifsc.stream`
+- Paste this URL into the URL field: `https://calendar.ifsc.stream`
 - Tap on "Subscribe"
 - Add a custom name for the calendar
 - Tap on "Add"
