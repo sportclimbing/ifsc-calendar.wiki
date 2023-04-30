@@ -4,7 +4,7 @@
 
 - Open Calendar.app
 - Click on `File` -> `New Calendar Subscription`
-- Paste the URL `http://calendar.ifsc.stream` into the URL field
+- Paste the URL `https://calendar.ifsc.stream` into the URL field
 - Click on "Subscribe"
 
 **Recommended**
