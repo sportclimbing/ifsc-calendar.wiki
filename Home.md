@@ -1,5 +1,6 @@
 ## Setup Guides for Different Calendars
-- **[Apple iPhone](https://github.com/nicoSWD/ifsc-calendar/wiki/Set-up-on-iPhone)**
+- **[iPhone/iPad](https://github.com/nicoSWD/ifsc-calendar/wiki/Set-up-on-iPhone)**
+- **[Mac Calendar](https://github.com/nicoSWD/ifsc-calendar/wiki/Setup-for-Mac-Calendar)**
 - **[Google Calendar](https://github.com/nicoSWD/ifsc-calendar/wiki/Set-up-for-Google-Calendar)**
 
 ## Missing a Guide?
